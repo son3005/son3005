@@ -16,6 +16,8 @@
 
 ### 🚀 What I Do
 
+<img align="right" width="185" src="https://media.giphy.com/media/tHIRLHtNwxpjIFqPdV/giphy.gif" alt="Pedro Raccoon" />
+
 - **Data Extraction & Web Scraping:** Automated scraping from websites and APIs, handling pagination, structured parsing, and clean exports (`CSV`, `Excel`, `JSON`, `Parquet`, `SQL`).
 - **Data Cleaning & Quality:** Deduplication, schema validation, error quarantine, and format standardization using Python, DuckDB, and Polars.
 - **ETL / ELT & Data Warehousing:** Building end-to-end pipelines with dbt (`staging → intermediate → marts`), dimensional modeling (Star Schema, SCD Type 2), and workflow orchestration with Apache Airflow.
