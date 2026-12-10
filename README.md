@@ -1,12 +1,15 @@
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=170&section=header&text=Sci%20Nguyen&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Engineer%20%7C%20Python%20Developer&descAlignY=60" width="100%" alt="Header Banner" />
 
-# Hi, I'm Sci Nguyen 👋
+  <a href="https://github.com/son3005">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Building+Reliable+ETL+%26+ELT+Data+Pipelines;Web+Scraping+%2B+Automated+Data+Cleaning;DuckDB+%7C+dbt+%7C+Airflow+%7C+PySpark+%7C+Docker;Open+for+Freelance+%26+Part-time+on+Upwork" alt="Typing SVG" />
+  </a>
 
-**Data Engineer & Python Developer** — Building reliable, automated data pipelines from web/API extraction and data cleaning to analytical warehousing.
+  <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-son3005-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/son3005)
-[![Upwork](https://img.shields.io/badge/Upwork-Available%20for%20Hire-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~015796397ae139263b)
-
+  [![GitHub](https://img.shields.io/badge/GitHub-son3005-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/son3005)
+  [![Upwork](https://img.shields.io/badge/Upwork-Available%20for%20Hire-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~015796397ae139263b)
+  ![Profile Views](https://komarev.com/ghpvc/?username=son3005&color=0e75b6&style=for-the-badge&label=PROFILE+VIEWS)
 </div>
 
 ---
@@ -52,8 +55,12 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=son3005&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Sci Nguyen's GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=son3005&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top Languages" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=son3005&theme=tokyonight" alt="Profile Summary" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=son3005&theme=tokyonight" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=son3005&theme=tokyonight" alt="Top Languages" />
 </div>
 
 <div align="center">
@@ -67,3 +74,7 @@
 Open to freelance and part-time opportunities in **Data Scraping**, **Python Data Automation**, and **Data Engineering**:
 - **Upwork:** [upwork.com/freelancers/~015796397ae139263b](https://www.upwork.com/freelancers/~015796397ae139263b)
 - **GitHub:** [github.com/son3005](https://github.com/son3005)
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1E3A8A,100:0F172A&height=100&section=footer" width="100%" alt="Footer Wave" />
+</div>
